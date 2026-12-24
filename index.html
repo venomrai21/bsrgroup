@@ -140,16 +140,6 @@
           <p class="text-base sm:text-lg text-slate-200 italic leading-relaxed mb-8" data-i18n="heroDesc">
             We help schools improve branding, teaching, academic activities, administration, and daily operations through practical services and support.
           </p>
-          <div class="flex flex-col sm:flex-row gap-3 mb-8">
-            <button type="button" id="heroSelectBtn" class="metallic-silver-btn inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-sm sm:text-base transition-all shadow-md">
-              <i data-lucide="plus-circle" class="w-4 h-4"></i>
-              <span data-i18n="heroPrimaryBtn">Select Services</span>
-            </button>
-            <a href="https://wa.me/917235003559" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-emerald-800 to-teal-900 hover:from-emerald-700 hover:to-teal-800 border border-emerald-600/60 text-white font-semibold text-sm sm:text-base transition-all shadow-md">
-              <i data-lucide="message-circle" class="w-4 h-4"></i>
-              <span data-i18n="heroWhatsAppBtn">WhatsApp Us</span>
-            </a>
-          </div>
           <div id="schoolTypePills" class="flex flex-wrap gap-2 text-xs text-slate-200"></div>
         </div>
       </div>
@@ -159,9 +149,9 @@
     <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
       <div class="max-w-2xl mb-10">
         <span class="text-xs font-bold uppercase tracking-widest text-steel-600 italic" data-i18n="servicesEyebrow">Our Services</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-steel-950 mt-1" data-i18n="servicesTitle">Practical Services for Formal Schools</h2>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-steel-950 mt-1" data-i18n="servicesTitle">Services As Per Your Need</h2>
         <p class="text-sm sm:text-base text-slate-700 mt-2 leading-relaxed italic" data-i18n="servicesDesc">
-          Select any service below to open the guided builder, list your school's issues, check priority scores, and add more services as needed.
+          Select the services below to open the builder, list your school's issues, check priority scores, and add more services as needed.
         </p>
       </div>
       <div id="homeServiceCards" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
@@ -172,7 +162,7 @@
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-8">
           <span class="text-xs font-bold uppercase tracking-widest text-slate-300 italic" data-i18n="pricingEyebrow">Pricing Information</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1" data-i18n="pricingTitle">Simple Individual Fees & Bundle Savings</h2>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1" data-i18n="pricingTitle">Bundle It & Save Big</h2>
           <p class="text-sm text-slate-300 mt-2 italic" data-i18n="pricingDesc">
             Pick only the services your school needs. Multi-service discounts are calculated automatically inside the service selector.
           </p>
@@ -190,12 +180,12 @@
               <tbody id="homePricingRows" class="divide-y divide-slate-700/80 text-slate-100"></tbody>
             </table>
           </div>
-          <div class="px-5 py-4 bg-gradient-to-r from-slate-800 to-slate-900 border-t border-slate-600 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div class="text-xs sm:text-sm text-slate-200 font-medium italic" data-i18n="pricingRuleLine">
-              Automatic bundle discount: 15% off when selecting 2 or 3 services, and 25% off when selecting all 4 services.
+          <div class="px-5 py-4 sm:pl-3 sm:pt-[19px] sm:pb-[11px] bg-gradient-to-r from-slate-800 to-slate-900 border-t border-slate-600 flex flex-col sm:flex-row sm:items-start gap-3 sm:gap-[9px]">
+            <div class="flex-1 text-base leading-snug sm:text-[21px] sm:leading-[2] text-slate-200 font-black italic text-center" data-i18n="pricingRuleLine">
+              Bundle discount: Get up to 25% off.
             </div>
             <button type="button" id="pricingOpenSelectorBtn" class="metallic-silver-btn inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg text-xs font-bold transition-all shrink-0">
-              <span data-i18n="btnOpenCalculator">Open Service Selector</span>
+              <span data-i18n="btnOpenCalculator">Open Service</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </button>
           </div>
@@ -386,7 +376,7 @@
         <ul class="space-y-2 text-xs sm:text-sm">
           <li class="flex items-center gap-2">
             <i data-lucide="phone" class="w-4 h-4 text-slate-400 shrink-0"></i>
-            <a href="tel:+917235003559" class="hover:text-white transition-colors">+91-7235003559</a>
+            <a href="tel:+917235003559" class="hover:text-white transition-colors">+91 7235003559</a>
           </li>
           <li class="flex items-center gap-2">
             <i data-lucide="mail" class="w-4 h-4 text-slate-400 shrink-0"></i>
@@ -394,7 +384,7 @@
           </li>
           <li class="flex items-start gap-2">
             <i data-lucide="map-pin" class="w-4 h-4 text-slate-400 shrink-0 mt-0.5"></i>
-            <span>Varanasi, Uttar Pradesh - 221002</span>
+            <span>Varanasi, Uttar Pradesh, Bharat</span>
           </li>
         </ul>
       </div>
@@ -403,13 +393,12 @@
         <ul class="space-y-2 text-xs">
           <li><button type="button" id="footerHomeBtn" class="hover:text-white transition-colors" data-i18n="navHome">Home</button></li>
           <li><button type="button" id="footerSelectBtn" class="hover:text-white transition-colors" data-i18n="navSelectServices">Select Services</button></li>
-          <li><a href="https://wa.me/917235003559" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">WhatsApp: +91-7235003559</a></li>
+          <li><a href="https://wa.me/917235003559" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">WhatsApp: +91 7235003559</a></li>
         </ul>
       </div>
     </div>
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-5 flex flex-col sm:flex-row justify-between gap-2 text-[11px] text-slate-400">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-5 sm:pt-0 text-xs sm:leading-[3] text-center text-slate-400">
       <span data-i18n="footerCopy">© 2026 BSR Group of Consultancy. All rights reserved.</span>
-      <span class="italic" data-i18n="footerScope">Focused exclusively on formal schools & educational institutions.</span>
     </div>
   </footer>
 
@@ -454,22 +443,20 @@
         heroEyebrow: "For Schools & Formal Educational Institutions",
         heroHeadline: "Better Systems. Stronger Academics. Smarter School Management.",
         heroDesc: "We help schools improve branding, teaching, academic activities, administration, and daily operations through practical services and support.",
-        heroPrimaryBtn: "Select Services",
-        heroWhatsAppBtn: "WhatsApp Us",
         servicesEyebrow: "Our Services",
-        servicesTitle: "Practical Services for Formal Schools",
-        servicesDesc: "Select any service below to open the guided builder, list your school's issues, check priority scores, and add more services as needed.",
+        servicesTitle: "Services As Per Your Need",
+        servicesDesc: "Select the services below to open the builder, list your school's issues, check priority scores, and add more services as needed.",
         cardProblemsLabel: "Problems covered",
         cardDeliverablesLabel: "Deliverables",
         cardBtn: "Add & Assess Service",
         pricingEyebrow: "Pricing Information",
-        pricingTitle: "Simple Individual Fees & Bundle Savings",
+        pricingTitle: "Bundle It & Save Big",
         pricingDesc: "Pick only the services your school needs. Multi-service discounts are calculated automatically inside the service selector.",
         tblService: "Service",
         tblTimeline: "Timeline",
         tblFee: "Fee",
-        pricingRuleLine: "Automatic bundle discount: 15% off when selecting 2 or 3 services, and 25% off when selecting all 4 services.",
-        btnOpenCalculator: "Open Service Selector",
+        pricingRuleLine: "Bundle discount: Get up to 25% off.",
+        btnOpenCalculator: "Open Service",
         howEyebrow: "How We Help Schools",
         howTitle: "Straightforward Working Process",
         btnBackHome: "Back to Home",
@@ -533,7 +520,6 @@
         footerContactTitle: "Contact",
         footerLinksTitle: "Quick Links",
         footerCopy: "© 2026 BSR Group of Consultancy. All rights reserved.",
-        footerScope: "Focused exclusively on formal schools & educational institutions.",
         resetModalTitle: "Reset All Selections?",
         resetModalDesc: "This clears all added services, ticked problems, additional requirements, and school details saved on this device.",
         btnCancel: "Cancel",
@@ -557,22 +543,20 @@
         heroEyebrow: "स्कूलों और औपचारिक शिक्षण संस्थानों के लिए",
         heroHeadline: "बेहतर सिस्टम। मज़बूत शिक्षा। स्मार्ट स्कूल प्रबंधन।",
         heroDesc: "हम व्यावहारिक सेवाओं और सहायता के माध्यम से स्कूलों की ब्रांडिंग, शिक्षण, शैक्षणिक गतिविधियों, प्रशासन और दैनिक संचालन को बेहतर बनाने में मदद करते हैं।",
-        heroPrimaryBtn: "सेवाएं चुनें",
-        heroWhatsAppBtn: "व्हाट्सएप करें",
         servicesEyebrow: "हमारी सेवाएं",
-        servicesTitle: "औपचारिक स्कूलों के लिए व्यावहारिक सेवाएं",
-        servicesDesc: "नीचे किसी भी सेवा को चुनें, समस्याएं दर्ज करें, प्राथमिकता स्कोर देखें और आवश्यकता अनुसार + बटन से अन्य सेवाएं जोड़ें।",
+        servicesTitle: "आपकी ज़रूरत के अनुसार सेवाएं",
+        servicesDesc: "बिल्डर खोलने के लिए नीचे दी गई सेवाएं चुनें, समस्याएं दर्ज करें, प्राथमिकता स्कोर देखें और आवश्यकता अनुसार + बटन से अन्य सेवाएं जोड़ें।",
         cardProblemsLabel: "शामिल समस्याएं",
         cardDeliverablesLabel: "डिलीवरेबल्स",
         cardBtn: "सेवा जोड़ें और जांचें",
         pricingEyebrow: "शुल्क जानकारी",
-        pricingTitle: "सरल व्यक्तिगत शुल्क और बंडल छूट",
+        pricingTitle: "बंडल चुनें, बड़ी बचत करें",
         pricingDesc: "केवल वही सेवाएं चुनें जिनकी आपके स्कूल को आवश्यकता है। एक से अधिक सेवा चुनने पर छूट स्वतः लागू होती है।",
         tblService: "सेवा",
         tblTimeline: "समय-सीमा",
         tblFee: "शुल्क",
-        pricingRuleLine: "स्वचालित बंडल छूट: 2 या 3 सेवाएं चुनने पर 15% छूट और सभी 4 सेवाएं चुनने पर 25% छूट।",
-        btnOpenCalculator: "सेवा चयनकर्ता खोलें",
+        pricingRuleLine: "बंडल छूट: 25% तक की छूट पाएं।",
+        btnOpenCalculator: "सेवा खोलें",
         howEyebrow: "हम स्कूलों की कैसे मदद करते हैं",
         howTitle: "सरल कार्य प्रक्रिया",
         btnBackHome: "होम पर वापस जाएं",
@@ -636,7 +620,6 @@
         footerContactTitle: "संपर्क",
         footerLinksTitle: "त्वरित लिंक",
         footerCopy: "© 2026 बीएसआर ग्रुप ऑफ कंसल्टेंसी। सर्वाधिकार सुरक्षित।",
-        footerScope: "केवल औपचारिक स्कूलों और शिक्षण संस्थानों पर केंद्रित।",
         resetModalTitle: "क्या सभी चयन रीसेट करें?",
         resetModalDesc: "इससे इस डिवाइस पर सहेजी गई सभी जोड़ी गई सेवाएं, टिक की गई समस्याएं, अतिरिक्त आवश्यकताएं और स्कूल विवरण साफ़ हो जाएंगे।",
         btnCancel: "रद्द करें",
@@ -660,7 +643,7 @@
     ];
 
     const HOW_STEPS = [
-      { en: "Add First Service", hi: "पहली सेवा जोड़ें", descEn: "Open the service your school needs most right now and start listing issues.", descHi: "जिस सेवा की सबसे पहले आवश्यकता है, उसे खोलें और समस्याएं लिखें।" },
+      { en: "Add Services", hi: "सेवाएं जोड़ें", descEn: "Open the service your school needs most right now and start listing issues.", descHi: "जिस सेवा की सबसे पहले आवश्यकता है, उसे खोलें और समस्याएं लिखें।" },
       { en: "Add More via (+)", hi: "(+) बटन से अन्य जोड़ें", descEn: "Use the + button to add Digital Tools, Branding, Administration, or Teacher Development.", descHi: "डिजिटल टूल्स, ब्रांडिंग, प्रशासन या शिक्षक विकास को + बटन से जोड़ें।" },
       { en: "Review Critical Score", hi: "गंभीरता स्कोर देखें", descEn: "Each service displays a live priority score so you can opt in only where needed.", descHi: "हर सेवा का लाइव स्कोर देखें और केवल ज़रूरी सेवाएं चुनें।" },
       { en: "Send on WhatsApp", hi: "व्हाट्सएप पर भेजें", descEn: "Share your full list and automatic quote directly to +91-7235003559.", descHi: "अपनी पूरी सूची और कोटेशन सीधे +91-7235003559 पर भेजें।" }
@@ -963,7 +946,7 @@
     }
 
     function renderHome() {
-      document.getElementById("schoolTypePills").innerHTML = SCHOOL_TYPES.map(st =>
+      document.getElementById("schoolTypePills").innerHTML = SCHOOL_TYPES.filter(st => st.id !== "nursery").map(st =>
         `<span class="px-2.5 py-1 rounded-full bg-slate-800/80 border border-slate-500/70 font-medium">${esc(st[state.lang])}</span>`
       ).join("");
 
@@ -1276,7 +1259,7 @@
       ["brandHomeBtn", "backHomeBtn", "footerHomeBtn"].forEach(id => {
         document.getElementById(id).addEventListener("click", openHomeView);
       });
-      ["headerSelectBtn", "heroSelectBtn", "pricingOpenSelectorBtn", "footerSelectBtn"].forEach(id => {
+      ["headerSelectBtn", "pricingOpenSelectorBtn", "footerSelectBtn"].forEach(id => {
         document.getElementById(id).addEventListener("click", () => openSelectionView(null));
       });
 
